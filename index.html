@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Weather App</h1>
+
+        <div class="search-container">
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name"
+            >
+            <button id="searchBtn">Search</button>
+        </div>
+    </header>
+
+    <main>
+
+        <div id="loading" class="loading hidden">
+            Loading...
+        </div>
+
+        <div id="error" class="error"></div>
+
+        <section class="hero">
+
+            <div id="weatherIcon" class="weather-icon">
+                ☀
+            </div>
+
+            <h2 id="cityName">
+                Lagos, Nigeria
+            </h2>
+
+            <div id="temperature" class="temperature">
+                28°C
+            </div>
+
+            <p id="description">
+                Clear Sky
+            </p>
+
+        </section>
+
+        <section class="stats">
+
+            <div class="stat-box">
+                <h3>Humidity</h3>
+                <p id="humidity">--%</p>
+            </div>
+
+            <div class="stat-box">
+                <h3>Wind Speed</h3>
+                <p id="wind">-- km/h</p>
+            </div>
+
+            <div class="stat-box">
+                <h3>UV Index</h3>
+                <p id="uv">N/A</p>
+            </div>
+
+        </section>
+
+        <section class="forecast-section">
+
+            <h2>5-Day Forecast</h2>
+
+            <div id="forecast" class="forecast-grid">
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
